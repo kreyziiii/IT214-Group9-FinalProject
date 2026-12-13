@@ -1,4 +1,4 @@
-package EquipmentManagementSystem.src.model;
+package model;
 
 import java.time.LocalDateTime;
 

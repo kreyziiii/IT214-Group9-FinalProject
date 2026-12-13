@@ -1,4 +1,4 @@
-package EquipmentManagementSystem.src.model;
+package model;
 
 public class Laptop extends Equipment {
 
