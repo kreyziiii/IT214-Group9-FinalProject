@@ -225,6 +225,18 @@ public class DashboardFrame extends JFrame {
     } else if (text.equals("Equipment")) {
         dispose();
         new EquipmentFrame(loggedInUser).setVisible(true);
+    } else if (text.equals("Borrowers")) {
+        dispose();
+        new BorrowerFrame(loggedInUser).setVisible(true);
+    } else if (text.equals("Borrowing")) {
+        dispose();
+    new BorrowingFrame(loggedInUser).setVisible(true);
+    } else if (text.equals("Returns")) {
+    dispose();
+    new ReturnFrame(loggedInUser).setVisible(true);
+    } else if (text.equals("Equipment Status")) {
+    dispose();
+    new EquipmentStatusFrame(loggedInUser).setVisible(true);
 
     } else {
         JOptionPane.showMessageDialog(
